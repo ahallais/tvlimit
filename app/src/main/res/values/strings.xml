@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">tvlimit</string>
+
+    <string name="code_choose">Choose a passcode</string>
+    <string name="code_choose_hint">4 characters, using 0–9, A and B</string>
+    <string name="code_confirm">Type it again to confirm</string>
+    <string name="code_mismatch">The two codes were different. Start again.</string>
+    <string name="code_enter">Enter the passcode</string>
+    <string name="code_wrong">Wrong code</string>
+    <string name="code_wait">Too many wrong codes. Try again in %d s.</string>
+    <string name="code_changed">Passcode saved</string>
+    <string name="clear">Clear</string>
+    <string name="leave">Leave</string>
+
+    <string name="lock_limit_title">Time is up for %s</string>
+    <string name="lock_limit_hint">%1$s used today. Enter the passcode for more time.</string>
+    <string name="lock_always_title">%s is locked</string>
+    <string name="lock_always_hint">Enter the passcode to open it.</string>
+    <string name="lock_hours_title">%s is blocked at this time</string>
+    <string name="lock_hours_hint">Blocked from %1$s to %2$s. Enter the passcode to open it.</string>
+    <string name="grant_until">Until %s</string>
+    <string name="grant_title">How much more time?</string>
+    <string name="grant_minutes">+%d min</string>
+    <string name="grant_day">Rest of the day</string>
+
+    <string name="apps_title">Daily limits</string>
+    <string name="apps_row_used">Used today: %s</string>
+    <string name="limit_none">No limit</string>
+    <string name="limit_locked">Always ask for the code</string>
+    <string name="limit_per_day">%s per day</string>
+    <string name="menu_limit">Daily limit: %s</string>
+    <string name="menu_hours">Blocked hours: %s</string>
+    <string name="row_hours">Blocked %s</string>
+    <string name="hours_none">None</string>
+    <string name="hours_range">%1$s – %2$s</string>
+    <string name="hours_from">%s: blocked from</string>
+    <string name="hours_until">%1$s: blocked from %2$s until</string>
+    <string name="change_code">Change passcode</string>
+    <string name="permissions">Permissions</string>
+    <string name="permissions_missing">Limits are NOT active: permissions are missing. Open “Permissions”.</string>
+
+    <string name="perm_title">Permissions</string>
+    <string name="perm_intro">tvlimit needs two permissions: one to see which app is open, one to show the lock screen over it.</string>
+    <string name="perm_usage">Usage access</string>
+    <string name="perm_overlay">Display over other apps</string>
+    <string name="perm_ok">%s: granted</string>
+    <string name="perm_missing">%s: missing</string>
+    <string name="perm_auto">Grant automatically</string>
+    <string name="perm_auto_hint">Turn on USB / ADB / network debugging in the TV’s developer options first. When the TV asks “Allow debugging?”, accept.</string>
+    <string name="perm_open_usage">Open usage access settings</string>
+    <string name="perm_open_overlay">Open overlay settings</string>
+    <string name="perm_no_screen">This TV has no settings screen for that. Use “Grant automatically” or a PC.</string>
+    <string name="perm_pc">Or, from a PC:\n%s</string>
+    <string name="perm_working">Connecting… accept the debugging request if the TV shows one.</string>
+    <string name="perm_done">All permissions granted.</string>
+    <string name="perm_not_applied">The commands ran, but a permission is still missing. TV answered: %s</string>
+    <string name="adb_unreachable">Debugging is not reachable on port 5555. Turn on USB / ADB / network debugging in developer options, or use a PC.</string>
+    <string name="adb_not_authorized">The debugging request was not accepted. Try again and choose “Allow”.</string>
+    <string name="adb_tls">This TV only accepts paired wireless debugging. Use the settings buttons or a PC.</string>
+    <string name="adb_failed">Debugging connection failed: %s</string>
+    <string name="done">Done</string>
+
+    <string name="notif_channel">Time limits</string>
+    <string name="notif_text">Watching time limits are active</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FF0B1733</color>
+    <color name="surface">#FF172B57</color>
+    <color name="accent">#FF3B78F5</color>
+    <color name="text">#FFF2F5FA</color>
+    <color name="text_dim">#FFA9BBDD</color>
+    <color name="error">#FFFF7B72</color>
+    <color name="icon_bg">#FFB9DDEB</color>
+    <color name="ok">#FF7CC4FF</color>
+
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:colorPrimaryDark">@color/bg</item>
+        <item name="android:textColorPrimary">@color/text</item>
+    </style>
+</resources>

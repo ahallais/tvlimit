@@ -1,0 +1,8 @@
+.gradle/
+build/
+local.properties
+.idea/
+.kotlin/
+
+# Third-party APK kept locally for reference, not ours to redistribute
+src/*.apk
